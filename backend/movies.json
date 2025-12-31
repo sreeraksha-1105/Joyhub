@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "The Cosmic Journey",
+        "genre": "Sci-Fi",
+        "description": "An epic journey through the stars to find a new home for humanity.",
+        "rating": 4.8,
+        "image": "https://via.placeholder.com/300x450?text=Cosmic+Journey"
+    },
+    {
+        "id": 2,
+        "title": "Love in Lavender",
+        "genre": "Romance",
+        "description": "A heartwarming love story set in the rolling fields of Provence.",
+        "rating": 4.5,
+        "image": "https://via.placeholder.com/300x450?text=Love+in+Lavender"
+    },
+    {
+        "id": 3,
+        "title": "Action Hero",
+        "genre": "Action",
+        "description": "Explosions, chases, and a hero who never gives up.",
+        "rating": 4.2,
+        "image": "https://via.placeholder.com/300x450?text=Action+Hero"
+    },
+    {
+        "id": 4,
+        "title": "Mystery of the Blue lake",
+        "genre": "Mystery",
+        "description": "A detective uncovers dark secrets in a serene lakeside town.",
+        "rating": 4.7,
+        "image": "https://via.placeholder.com/300x450?text=Mystery+Blue"
+    },
+    {
+        "id": 5,
+        "title": "Comedy Central",
+        "genre": "Comedy",
+        "description": "Laugh out loud with this hilarious group of friends.",
+        "rating": 4.0,
+        "image": "https://via.placeholder.com/300x450?text=Comedy+Central"
+    }
+]
